@@ -4,7 +4,7 @@
 
 I've spent ten years working with banking data, in credit risk, business intelligence and predictive modelling. I like problems that start in operations: a check that's done by hand, a report that takes a day to prepare, a risk that only shows up at month-end. Then I build whatever fixes them, whether that's a model, a matching algorithm or a data pipeline.
 
-At the moment I'm researching how to predict whether a large language model fine-tuning job will be feasible, and how to pick the cheapest configuration that will run it.
+I'm currently researching how machine learning and uncertainty-guided sequential optimisation can identify economically efficient LLM fine-tuning configurations under constrained computational budgets.
 
 Based in Zambia.
 
