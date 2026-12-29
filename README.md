@@ -20,7 +20,7 @@ Repositories are tagged by area, so these lists stay current:
 |---|---|
 | **Data science** | Python, pandas, scikit-learn, PyTorch, TensorFlow/Keras, Hugging Face, NLP |
 | **Geospatial** | GeoPandas, Shapely, Folium |
-| **Data engineering** | SQL, PostgreSQL, Oracle Database, PySpark, Apache Airflow, AWS (S3, EC2, SSM) |
+| **Data engineering** | SQL, PostgreSQL, Oracle Database, PySpark, Apache Airflow, AWS, Azure Databricks |
 | **Software engineering** | Python OOP, FastAPI, pytest, Git, Github, GitHub Actions, Gitlab, Gitlab CI/CD, Docker, HTML/CSS |
 | **Visualisation** | Plotly, Dash, Streamlit, Power BI, Looker |
 
