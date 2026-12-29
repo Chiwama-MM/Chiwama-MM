@@ -22,7 +22,7 @@ Repositories are tagged by area, so these lists stay current:
 | **Geospatial** | GeoPandas, Shapely, Folium |
 | **Data engineering** | SQL, PostgreSQL, Oracle Database, PySpark, Apache Airflow, AWS (S3, EC2, SSM) |
 | **Software engineering** | Python OOP, FastAPI, pytest, Git, Github, GitHub Actions, Gitlab, Gitlab CI/CD, Docker, HTML/CSS |
-| **Visualisation** | Plotly, Dash, Streamlit, Power BI |
+| **Visualisation** | Plotly, Dash, Streamlit, Power BI, Looker |
 
 #### Education
 
