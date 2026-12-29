@@ -2,7 +2,7 @@
 
 **Data scientist who also builds the pipelines and software around the models.**
 
-I've spent ten years working with banking data, in credit risk, business intelligence and predictive modelling. I like problems that start in operations: a check that's done by hand, a report that takes a day to prepare, a risk that only shows up at month-end. Then I build whatever solves the problem, whether that's a machine learning model, a data pipeline or a software application.
+I've spent ten years working with banking data, in credit risk, business intelligence and predictive modelling. I like problems that start in operations: a check that's done by hand, a report that takes a day to prepare, a risk that only shows up at month-end. Then I build whatever solves the problem, whether that's a machine learning model, a BI dashnboard, a data pipeline or a software application.
 
 I'm currently researching how machine learning and uncertainty-guided sequential optimisation can identify economically efficient LLM fine-tuning configurations under constrained computational budgets.
 
